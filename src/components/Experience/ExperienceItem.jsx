@@ -170,7 +170,11 @@ const ExperienceItem = ({
         <Company color={index % COLORS.length}>{company}</Company>
       )}
       <ArrowContainer>
-        <ArrowButton onClick={() => setOpen(!open ? index : -1)}>
+        <ArrowButton
+          aria-label={open ? "Hide details" : "Show details"}
+          aria-expanded={Boolean(open)}
+          onClick={() => setOpen(!open ? index : -1)}
+        >
           <Arrow open={open} />
         </ArrowButton>
       </ArrowContainer>

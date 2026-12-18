@@ -6,18 +6,67 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0c0a1f" />
     <meta
-      name="Alejandro Marmolejo's Website"
-      content="Web site containing information about my experience as a developer"
+      name="description"
+      content="Alejandro Marmolejo, Software Engineer specializing in the design and development of web applications. Experience, education, skills and contact."
     />
     <link rel="apple-touch-icon" href="/logo192.png" />
     <link rel="manifest" href="/manifest.json" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="/fonts/Approach-Regular.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
-    <title>Alejandro Marmolejo</title>
+    <link
+      rel="preload"
+      href="/fonts/Approach-Bold.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style>
+      @font-face {
+        font-family: "Approach";
+        src: url("/fonts/Approach-Regular.woff2") format("woff2");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Approach";
+        src: url("/fonts/Approach-Bold.woff2") format("woff2");
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Fira Code";
+        src: url("/fonts/FiraCode-400.woff2") format("woff2");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Fira Code";
+        src: url("/fonts/FiraCode-600.woff2") format("woff2");
+        font-weight: 600;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Fira Code";
+        src: url("/fonts/FiraCode-700.woff2") format("woff2");
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+      html,
+      body {
+        background-color: #05040c;
+      }
+    </style>
+    <title>Alejandro Marmolejo | Software Engineer</title>
   </head>
   <body>
     <div id="root"></div>

@@ -56,7 +56,7 @@ const Title = styled.h1`
 const ContactSectionTitle = ({ className, number, title }) => {
   return (
     <SectionTitleContainer className={className}>
-      <Caret src={CaretIcon} />
+      <Caret src={CaretIcon} alt="" />
       <Number>0{number}.</Number>
       <Title>{title}_</Title>
     </SectionTitleContainer>
