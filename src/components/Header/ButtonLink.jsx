@@ -10,8 +10,16 @@ const ButtonLinkA = styled.a`
 
 const ButtonLink = ({ type, ...rest }) => {
   return (
-    <ButtonLinkA {...rest}>
-      <img src={type === "linkedin" ? LinkedInIcon : GitHubIcon} alt="" />
+    <ButtonLinkA
+      aria-label={type === "linkedin" ? "LinkedIn profile" : "GitHub profile"}
+      {...rest}
+    >
+      <img
+        src={type === "linkedin" ? LinkedInIcon : GitHubIcon}
+        alt=""
+        width={32}
+        height={32}
+      />
     </ButtonLinkA>
   );
 };

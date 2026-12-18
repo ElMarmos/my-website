@@ -100,15 +100,15 @@ const SkillBody = styled.p`
 const renderImage = (number) => {
   switch (number) {
     case 0:
-      return <SkillImage src={WebDevelopmentIcon} />;
+      return <SkillImage alt="" width={96} height={96} src={WebDevelopmentIcon} />;
     case 1:
-      return <SkillImage src={FrontEndDevelopmentIcon} />;
+      return <SkillImage alt="" width={96} height={96} src={FrontEndDevelopmentIcon} />;
     case 2:
-      return <SkillImage src={AWSIcon} />;
+      return <SkillImage alt="" width={96} height={96} src={AWSIcon} />;
     case 3:
-      return <SkillImage src={OtherTechnologiesIcon} />;
+      return <SkillImage alt="" width={96} height={96} src={OtherTechnologiesIcon} />;
     default:
-      return <SkillImage src={WebDevelopmentIcon} />;
+      return <SkillImage alt="" width={96} height={96} src={WebDevelopmentIcon} />;
   }
 };
 

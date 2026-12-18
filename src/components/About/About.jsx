@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import MyPhoto from "../../assets/images/picture.png";
+import MyPhoto from "../../assets/images/picture.webp";
 
 const AboutContainer = styled.section`
   padding: 96px 0 48px;
@@ -80,6 +80,7 @@ const MyImageContainer = styled.div`
 
 const MyImage = styled.img`
   height: 100%;
+  width: auto;
   background-color: ${(props) => props.theme.primary};
   z-index: 1;
 `;
@@ -127,7 +128,14 @@ const About = ({ data, ...rest }) => {
       <MyImageContainer>
         <ImageDecorationLeft />
         <ImageDecorationRight />
-        <MyImage src={MyPhoto} alt="" />
+        <MyImage
+          src={MyPhoto}
+          alt="Portrait of Alejandro Marmolejo"
+          width={560}
+          height={560}
+          loading="lazy"
+          decoding="async"
+        />
       </MyImageContainer>
     </AboutContainer>
   );

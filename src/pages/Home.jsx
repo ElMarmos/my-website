@@ -6,10 +6,10 @@ import Experience from "../components/Experience/Experience";
 import Header from "../components/Header";
 import Skills from "../components/Skills";
 
-const HomeContainer = styled.div`
+const HomeContainer = styled.main`
   background-color: ${(props) => props.theme.mainBackground};
   color: white;
-  font-family: "Approach";
+  font-family: "Approach", sans-serif;
 `;
 
 const Home = ({ data }) => {

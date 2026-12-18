@@ -191,10 +191,10 @@ const Contact = ({
     <ContactContainer {...rest}>
       <ContactDecorationContainer>
         <LeftTriangleContainer>
-          <TriangleImage src={selectTriangleImage(size.width)} />
+          <TriangleImage alt="" src={selectTriangleImage(size.width)} />
         </LeftTriangleContainer>
         <RightTriangleContainer>
-          <TriangleImage src={selectTriangleImage(size.width, "down")} />
+          <TriangleImage alt="" src={selectTriangleImage(size.width, "down")} />
         </RightTriangleContainer>
         <Line />
       </ContactDecorationContainer>

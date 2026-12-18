@@ -107,7 +107,7 @@ function Header({ data, links, navbarItems }) {
           <ButtonLink href={links.github} target="_blank" />
           <ButtonLink type="linkedin" href={links.linkedin} target="_blank" />
         </ButtonLinksContainer>
-        <ArrowDownImg src={ArrowDown} />
+        <ArrowDownImg src={ArrowDown} alt="" />
       </HeaderContainerMax>
     </HeaderContainer>
   );

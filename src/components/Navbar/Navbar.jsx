@@ -229,7 +229,7 @@ const Navbar = ({ items = [] }) => {
               <LogoContainer>
                 <Logo src={logo} alt="" />
               </LogoContainer>
-              <OpenNavButton onClick={() => setOpen(true)}>
+              <OpenNavButton aria-label="Open menu" onClick={() => setOpen(true)}>
                 <img src={menu} alt="" />
               </OpenNavButton>
             </ClosedNavbarContainer>
@@ -247,7 +247,10 @@ const Navbar = ({ items = [] }) => {
                   </Item>
                 ))}
               </ItemsContainer>
-              <CloseNavButton onClick={() => setOpen(false)}>
+              <CloseNavButton
+                aria-label="Close menu"
+                onClick={() => setOpen(false)}
+              >
                 <img src={menuClose} alt="" />
               </CloseNavButton>
             </NavbarNavContainer>
